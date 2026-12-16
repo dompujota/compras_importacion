@@ -1,0 +1,28 @@
+{
+  "ordenes": [],
+  "recepciones": [],
+  "importaciones": [
+    {
+      "fecha": "9:26:38 a. m.",
+      "valorFobTotal": 8875,
+      "valorCif": 9445,
+      "costoTotalImportacion": 10175,
+      "desgloseItems": [
+        {
+          "sku": "SKU-IPHONE-16",
+          "cantidad": 10,
+          "costoUnitarioFob": 850,
+          "costoUnitarioAdquisicion": 974.507,
+          "costoTotalLinea": 9745.07
+        },
+        {
+          "sku": "SKU-CARGADOR-20W",
+          "cantidad": 25,
+          "costoUnitarioFob": 15,
+          "costoUnitarioAdquisicion": 17.1972,
+          "costoTotalLinea": 429.93
+        }
+      ]
+    }
+  ]
+}
