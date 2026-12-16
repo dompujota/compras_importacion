@@ -19,4 +19,9 @@ export const RecepcionAccesorioSchema = z.object({
 });
 
 export type RecepcionSerializadaInput = z.infer<typeof RecepcionSerializadaSchema>;
+< HEAD
 export type RecepcionAccesorioInput = z.infer<typeof RecepcionAccesorioSchema>;
+=======
+export type RecepcionAccesorioInput = z.infer<typeof RecepcionAccesorioSchema>;
+>>>>>>> 507ec04dd6eb2778856ed25d713360a3073c429a
+

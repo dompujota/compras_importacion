@@ -67,4 +67,9 @@ export class PurchasesService {
       orderBy: { createdAt: 'desc' },
     });
   }
+< HEAD
 }
+=======
+}
+>>>>>>> 507ec04dd6eb2778856ed25d713360a3073c429a
+

@@ -29,4 +29,9 @@ export const CambiarEstadoOrdenSchema = z.object({
   motivoCancelacion: z.string().optional(),
 });
 
+< HEAD
 export type CrearOrdenCompraInput = z.infer<typeof CrearOrdenCompraSchema>;
+=======
+export type CrearOrdenCompraInput = z.infer<typeof CrearOrdenCompraSchema>;
+>>>>>>> 507ec04dd6eb2778856ed25d713360a3073c429a
+
